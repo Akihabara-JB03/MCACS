@@ -1,0 +1,12 @@
+C:\Users\Owner\Desktop\MCACS\bin\Debug\net10.0\MCACS.deps.json
+C:\Users\Owner\Desktop\MCACS\bin\Debug\net10.0\MCACS.dll
+C:\Users\Owner\Desktop\MCACS\bin\Debug\net10.0\MCACS.pdb
+C:\Users\Owner\Desktop\MCACS\obj\Debug\net10.0\MCACS.csproj.AssemblyReference.cache
+C:\Users\Owner\Desktop\MCACS\obj\Debug\net10.0\MCACS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Owner\Desktop\MCACS\obj\Debug\net10.0\MCACS.AssemblyInfoInputs.cache
+C:\Users\Owner\Desktop\MCACS\obj\Debug\net10.0\MCACS.AssemblyInfo.cs
+C:\Users\Owner\Desktop\MCACS\obj\Debug\net10.0\MCACS.csproj.CoreCompileInputs.cache
+C:\Users\Owner\Desktop\MCACS\obj\Debug\net10.0\MCACS.dll
+C:\Users\Owner\Desktop\MCACS\obj\Debug\net10.0\refint\MCACS.dll
+C:\Users\Owner\Desktop\MCACS\obj\Debug\net10.0\MCACS.pdb
+C:\Users\Owner\Desktop\MCACS\obj\Debug\net10.0\ref\MCACS.dll
